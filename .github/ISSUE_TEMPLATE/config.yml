@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help and setup questions
+    url: https://braydendolph.github.io/console-connect-releases/help.html
+    about: Installing, console cables, license keys and moving to a new computer.

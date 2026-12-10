@@ -1,0 +1,39 @@
+RACKSIDE END USER LICENSE AGREEMENT
+Version 1 · Effective [DATE]
+
+This agreement is between you and Brayden Dolph ("the developer", "we"), who makes Rackside. By installing or using Rackside you agree to it. If you don't agree, don't install or use Rackside.
+
+1. LICENSE
+Rackside is licensed, not sold. We give you a personal, non-exclusive, non-transferable license to install and use Rackside.
+- Free features may be used by anyone, at home or at work.
+- Rackside Pro features need a Pro license (or an active free trial). One Pro license is for one person, on the number of computers shown when you bought it. Team licenses cover the number of people bought.
+- You may move a Pro license to a new computer by deactivating it on the old one (Settings › Rackside Pro).
+
+2. WHAT YOU MAY NOT DO
+You may not: sell, rent, lend or sublicense Rackside or a license key; share a license key beyond what you bought; get around the license check, the trial or any other technical limit; copy, modify, decompile or reverse-engineer Rackside, except where the law allows it despite this term; or remove copyright or license notices.
+
+3. YOUR DEVICES AND DATA
+Rackside connects to network devices you choose and can change their configuration (for example with Push config or Restore). You are responsible for having permission to access those devices and for checking every change before you apply it, especially on production networks. Your device lists, configs, backups, logs and passwords stay on your computer, except where the Privacy Policy says otherwise.
+
+4. PURCHASES, TRIALS AND REFUNDS
+Payments are handled by our reseller, Polar (polar.sh), which is the merchant of record for your purchase and whose terms also apply to it. The trial lasts 14 days from the first time you run a version of Rackside that has Pro. Refunds follow the Refund Policy on the Rackside website. A refunded license stops working.
+
+5. UPDATES
+Rackside checks for and installs updates automatically unless you turn this off in Settings. Updates may add, change or remove features. A one-time Pro purchase includes the updates described when you bought it.
+
+6. OPEN-SOURCE COMPONENTS
+Rackside includes open-source software under its own licenses, listed in Settings › About › Open-source licenses. Those licenses apply to those components.
+
+7. NO WARRANTY
+RACKSIDE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. WE DON'T PROMISE THAT RACKSIDE WILL BE ERROR-FREE, WORK WITH EVERY DEVICE, OR THAT BACKUPS WILL BE COMPLETE.
+
+8. LIMITATION OF LIABILITY
+TO THE EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, INCLUDING NETWORK OUTAGES, LOST DATA, LOST PROFITS OR DEVICE MISCONFIGURATION, ARISING FROM YOUR USE OF RACKSIDE. OUR TOTAL LIABILITY IS LIMITED TO THE AMOUNT YOU PAID FOR RACKSIDE IN THE 12 MONTHS BEFORE THE CLAIM, OR US$10 IF YOU PAID NOTHING. Some places don't allow these limits, so they may not all apply to you.
+
+9. ENDING THIS AGREEMENT
+This agreement lasts until it ends. It ends automatically if you break it. You can end it by uninstalling Rackside. Sections 2, 7, 8 and 10 continue after it ends.
+
+10. GENERAL
+This agreement is governed by the laws of the State of [STATE], United States, without regard to its conflict-of-law rules. If part of it can't be enforced, the rest still applies. We may update this agreement; Rackside will ask you to accept a new version before you keep using it. This is the whole agreement between you and us about Rackside.
+
+Questions: [SUPPORT EMAIL]

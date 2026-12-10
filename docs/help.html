@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Help · Rackside</title>
+<meta name="description" content="How to install Rackside, connect a console cable, use SSH, activate Rackside Pro and move to a new computer.">
+<link rel="icon" href="img/favicon.svg?v=5" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.svg" alt="">Rackside</a>
+    <nav aria-label="Pages"><a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="help.html" aria-current="page">Help</a><a href="changelog.html">What's new</a></nav>
+    <a class="btn accent" href="index.html#download">Download</a>
+  </div>
+</header>
+<main id="top">
+<section class="page-head"><div class="wrap"><span class="caption">Help</span><h1 style="margin-top:10px">Getting started with Rackside</h1><p class="lead">Short answers to the things people ask most. Something missing? Use Report a bug in Settings › About, or get in touch below.</p></div></section><section class="band" style="padding-block:48px"><div class="wrap">
+<div class="prose">
+<h2 id="install">Installing</h2>
+<p>Download the right file for your computer from the <a href="index.html#download">download section</a>, then follow the <a href="index.html#first-launch">first launch steps</a>. You only install once: Rackside updates itself.</p>
+
+<h2 id="console">Your first console connection</h2>
+<ol>
+<li>Plug the console cable into your computer and the switch.</li>
+<li>Open Rackside. On <b>Connect › Serial / USB</b> the cable appears by itself, usually within a second.</li>
+<li>Click it. Rackside uses 9600 baud by default, presses Enter for you, and tells you if nothing answers (usually the wrong speed: use <b>Detect baud rate</b> in the terminal's menu).</li>
+</ol>
+<p>No cable showing? Windows may need the driver for your cable's chip (FTDI, Prolific, Silicon Labs or CH340), and on Linux see below.</p>
+
+<h2 id="linux">Linux: console cables, TFTP and syslog</h2>
+<p>To use USB console cables, add yourself to the serial group once, then sign out and back in:</p>
+<pre>sudo usermod -aG dialout $USER</pre>
+<p>The TFTP and syslog servers use ports 69 and 514. Rackside explains the one-time step it needs the first time you start them.</p>
+
+<h2 id="ssh">SSH and Telnet</h2>
+<p>On <b>Connect › Network</b>, type an address (for example <code>admin@10.0.0.1</code>) and press Enter. Save it to Devices to keep the address, sign-in and notes together. The first time you connect, Rackside shows the device's key fingerprint: check it matches before trusting it.</p>
+
+<h2 id="pro">Rackside Pro and your license key</h2>
+<ul>
+<li><b>Activate:</b> Settings › Rackside Pro, paste the key from your purchase email, click Activate.</li>
+<li><b>New computer:</b> on the old one, click <b>Move to another computer</b>, then activate on the new one. Lost the old computer? Email us and we'll free the slot.</li>
+<li><b>“That key can’t be used on another computer”</b> means it's active on 3 computers already.</li>
+<li><b>Offline:</b> Pro keeps working for up to 30 days without internet.</li>
+</ul>
+
+<h2 id="move">Moving to a new computer</h2>
+<p>Settings › Devices › <b>Move to another computer › Export</b> saves your devices, sign-in profiles, notes and settings to one file locked with a password you choose. On the new computer, choose <b>Import</b>. Backups live in your Documents folder (or the folder you picked), so copy that too.</p>
+
+<h2 id="updates">Updates</h2>
+<p>Rackside checks every few hours, downloads in the background and installs when you quit. <b>Settings › General › Check now</b> does it straight away.</p>
+
+<h2 id="contact">Contact and bug reports</h2>
+<p>In the app: <b>Settings › About › Report a bug</b> fills in your version and system for you. Or open an issue on <a href="https://github.com/braydendolph/console-connect-releases/issues/new/choose" rel="noopener">GitHub</a>. Issues there are public, so leave out passwords and configs.</p>
+</div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.svg" alt="">Rackside</a>
+    <span>Made by Brayden Dolph</span>
+    <nav aria-label="Links"><a href="pricing.html">Pricing</a><a href="help.html">Help</a><a href="changelog.html">What's new</a><a href="help.html#contact">Support</a><a href="terms.html">Terms and refunds</a><a href="privacy.html">Privacy</a><a href="eula.html">License agreement</a></nav>
+  </div>
+</footer>
+</body>
+</html>

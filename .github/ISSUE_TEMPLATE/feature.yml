@@ -1,0 +1,19 @@
+name: Suggest a feature
+description: An idea that would make Rackside more useful for you.
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job you're doing when you wish Rackside did more. This matters more than the exact solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+  - type: input
+    id: version
+    attributes:
+      label: Rackside version and system

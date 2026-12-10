@@ -1,0 +1,41 @@
+RACKSIDE PRIVACY POLICY
+Effective [DATE]
+
+Rackside is made by Brayden Dolph. This policy explains what leaves your computer when you use Rackside. The short version: your devices, configs, backups, logs and passwords never do.
+
+WHAT STAYS ON YOUR COMPUTER
+Saved devices, sign-in profiles and passwords (encrypted by your computer's keychain), config backups, session logs, syslog messages, notes, network maps, inventories and settings. We can't see any of it. If you choose a shared or cloud folder for backups, that folder's provider handles those files.
+
+WHAT RACKSIDE SENDS, AND WHY
+
+1. Update checks
+Rackside asks GitHub for the latest version every few hours and downloads updates from GitHub. GitHub sees your IP address and the Rackside version, as with any download. You can turn automatic checks off in Settings › General. GitHub's privacy statement applies.
+
+2. License checks (Rackside Pro)
+When you activate a key, Rackside sends Polar (our reseller) the key, a random ID made for this installation, your computer's name (so you can tell your computers apart in your purchase page) and your operating system. Every few days it re-checks the key with the key and that random ID. Nothing about your devices or network is sent.
+
+3. Purchases
+When you buy Pro, Polar collects your name, email, billing country and payment details to process the payment, calculate tax and send your receipt and key. We receive your name, email, country and what you bought. We never see your full card number. Polar's privacy policy applies.
+
+4. Crash reports (off unless you turn them on)
+If you turn on Settings › About › Send crash reports, a crash sends technical details (app version, operating system, memory state at the time of the crash) to our crash reporting service. It doesn't include device configs, passwords or terminal text.
+
+5. Feedback
+"Report a bug" and "Suggest a feature" open GitHub in your browser with your Rackside version and operating system filled in. Nothing is sent until you submit it, and issues on GitHub are public. "Email support" opens your email app.
+
+WHAT WE DON'T DO
+No advertising, no selling or sharing your data, no tracking of which features you use, no accounts.
+
+HOW LONG WE KEEP IT
+Purchase records: as long as tax law requires. License records: while your license exists. Crash reports: up to 90 days. Support emails: until the issue is resolved and for a reasonable time after.
+
+YOUR CHOICES AND RIGHTS
+You can turn off update checks and crash reports, deactivate your key, and ask us to see, correct or delete the information we hold about you by emailing [SUPPORT EMAIL]. Depending on where you live (for example the EU, UK or California), you may have further rights, which we will honour.
+
+CHILDREN
+Rackside is a tool for network professionals and isn't meant for children under 13.
+
+CHANGES
+If this policy changes, the new version will be on the Rackside website and in the app, with a new effective date.
+
+Contact: [SUPPORT EMAIL]
