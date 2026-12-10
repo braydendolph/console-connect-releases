@@ -19,6 +19,7 @@ ISSUES = 'https://github.com/braydendolph/console-connect-releases/issues/new/ch
 BUY_ONCE = ''      # Polar checkout link for Pro (one-time)
 BUY_MONTHLY = ''   # Polar checkout link for Pro (monthly)
 SUPPORT = ''       # support email address
+LAUNCH_SPOTS = 100 # launch price ($7.99 instead of $8.99) for this many subscribers; set to 0 to end it
 
 NAV = [('index.html#features', 'Features'), ('pricing.html', 'Pricing'), ('help.html', 'Help'), ('changelog.html', "What's new")]
 
@@ -78,6 +79,13 @@ def buy(link, label, cls='btn accent'):
 
 
 # ------------------------------------------------------------------ pricing
+if LAUNCH_SPOTS:
+    MONTHLY_PRICE = '$7.99 <small>a month</small> <s class="was" aria-label="regular price">$8.99</s>'
+    LAUNCH_BADGE = '<span class="launch-badge">Launch price</span>'
+    LAUNCH_NOTE = f'<p class="launch-note">For the first {LAUNCH_SPOTS} subscribers, locked in for as long as you stay subscribed. After that, Pro monthly is $8.99.</p>'
+    LAUNCH_FAQ = f"<details><summary>What's the launch price?</summary><p>The first {LAUNCH_SPOTS} people to subscribe pay $7.99 a month instead of $8.99, and keep that price for as long as they stay subscribed.</p></details>"
+else:
+    MONTHLY_PRICE, LAUNCH_BADGE, LAUNCH_NOTE, LAUNCH_FAQ = '$8.99 <small>a month</small>', '', '', ''
 pricing = head('Pricing', 'Free for consoles. Pro for running a network.',
                'Everything you need to get onto a device is free, forever. Rackside Pro adds the tools that save hours across many devices. Try every Pro feature free for 14 days, no card needed.')
 pricing += band(f"""
@@ -88,14 +96,16 @@ pricing += band(f"""
     <a class="btn" href="index.html#download">Download</a>
   </div>
   <div class="plan best">
-    <h3>Pro</h3><div class="price">$49 <small>one time</small></div>
-    <ul><li>Everything in Free</li><li>Config backups, scheduled, with Git history</li><li>Config checks after every backup</li><li>Push config to many devices, safely</li><li>Network map from CDP and LLDP</li><li>Run commands and collect inventory</li><li>Syslog server and backups after a change</li><li>Live device status and alerts</li><li>All 5.x updates</li></ul>
-    {buy(BUY_ONCE, 'Buy Pro')}
+    {LAUNCH_BADGE}
+    <h3>Pro monthly</h3><div class="price">{MONTHLY_PRICE}</div>
+    {LAUNCH_NOTE}
+    <ul><li>Everything in Free</li><li>Config backups, scheduled, with Git history</li><li>Config checks after every backup</li><li>Push config to many devices, safely</li><li>Network map from CDP and LLDP</li><li>Run commands and collect inventory</li><li>Syslog server and backups after a change</li><li>Live device status and alerts</li><li>Every update while subscribed</li><li>Cancel any time; Free keeps working</li></ul>
+    {buy(BUY_MONTHLY, 'Start Pro')}
   </div>
   <div class="plan">
-    <h3>Pro monthly</h3><div class="price">$5 <small>a month</small></div>
-    <ul><li>Everything in Pro</li><li>Every update while subscribed</li><li>Cancel any time; Free keeps working</li></ul>
-    {buy(BUY_MONTHLY, 'Subscribe', 'btn')}
+    <h3>Pro one time</h3><div class="price">$99 <small>once</small></div>
+    <ul><li>Everything in Pro monthly</li><li>Yours to keep, no subscription</li><li>All 5.x updates included</li></ul>
+    {buy(BUY_ONCE, 'Buy once', 'btn')}
   </div>
 </div>
 <p class="notice" id="soon">Rackside Pro goes on sale with version 5.2. Until then every feature is free. Prices are in US dollars; tax is added at checkout where it applies.</p>
@@ -103,13 +113,14 @@ pricing += band(f"""
 pricing += band("""
 <div class="grid-head"><span class="caption">Questions</span><h2>About buying</h2></div>
 <div class="faq">
+LAUNCH_FAQ_HERE
 <details><summary>How does the trial work?</summary><p>Every Pro feature is on for 14 days after you first open Rackside 5.2 or later. No card, no account. When it ends, consoles and network tools keep working and your saved backups stay where they are.</p></details>
 <details><summary>How many computers can I use?</summary><p>One license is for one person on up to 3 of their own computers. Move it from Settings › Rackside Pro › Move to another computer.</p></details>
 <details><summary>Can I get a refund?</summary><p>Yes, within 30 days, no questions asked. See <a href="terms.html">Terms and refunds</a>.</p></details>
 <details><summary>Does Pro need the internet?</summary><p>Only to activate. After that the key is re-checked every few days, and Pro keeps working offline for up to 30 days, so labs and flights are fine.</p></details>
 <details><summary>Who handles payment?</summary><p>Polar, our reseller, processes payments and sales tax, and emails your receipt and key. We never see your card number.</p></details>
 <details><summary>Do you have team or student pricing?</summary><p>Yes. Email us for team licenses, or for a student license if you're studying for a network certification.</p></details>
-</div>""", alt=True)
+</div>""".replace('LAUNCH_FAQ_HERE', LAUNCH_FAQ), alt=True)
 page('pricing.html', 'Pricing · Rackside', 'Rackside is free for serial, SSH and Telnet consoles. Rackside Pro adds config backups, push config, a network map and more, with a 14-day free trial.', pricing, 'pricing.html')
 
 # ------------------------------------------------------------------ help
@@ -200,7 +211,7 @@ compare('putty-alternative.html', 'PuTTY', 'A PuTTY alternative built for networ
 
 compare('securecrt-alternative.html', 'SecureCRT', 'A SecureCRT alternative for network engineers',
         'SecureCRT is a powerful paid terminal. Rackside focuses on switches, routers and firewalls, and puts backups, a network map and push config next to your sessions.',
-        [('Price', 'Free for consoles; Pro is $49 one time', 'Paid license'),
+        [('Price', 'Free for consoles; Pro from $7.99 a month, or $99 once', 'Paid license'),
          ('Windows, Mac and Linux', 'Yes', 'Yes'),
          ('Finds your console cable', 'Yes, automatically', 'You pick the port'),
          ('Config backups with Git history', 'Pro', 'With your own scripts'),
