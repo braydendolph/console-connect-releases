@@ -18,7 +18,7 @@ When you activate a key, Rackside sends Polar (our reseller) the key, a random I
 When you buy Pro, Polar collects your name, email, billing country and payment details to process the payment, calculate tax and send your receipt and key. We receive your name, email, country and what you bought. We never see your full card number. Polar's privacy policy applies.
 
 4. Crash reports (off unless you turn them on)
-If you turn on Settings › About › Send crash reports, a crash sends technical details (app version, operating system, memory state at the time of the crash) to our crash reporting service. It doesn't include device configs, passwords or terminal text.
+If you turn on Settings › About › Send crash reports, a crash sends technical details (app version, operating system, memory state at the time of the crash) to our crash reporting service. It is meant for fixing the crash, not for collecting your data, but a memory snapshot can in rare cases include fragments of what Rackside had open at that moment. Crash reports are kept for up to 90 days and used only to fix bugs.
 
 5. Feedback
 "Report a bug" and "Suggest a feature" open GitHub in your browser with your Rackside version and operating system filled in. Nothing is sent until you submit it, and issues on GitHub are public. "Email support" opens your email app.

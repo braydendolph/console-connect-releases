@@ -53,7 +53,7 @@ def page(name, title, desc, body, active=''):
   <div class="wrap">
     <a class="brand" href="index.html"><img src="img/icon.svg" alt="">Rackside</a>
     <span>Made by Brayden Dolph</span>
-    <nav aria-label="Links"><a href="pricing.html">Pricing</a><a href="help.html">Help</a><a href="changelog.html">What's new</a>{support}<a href="terms.html">Terms and refunds</a><a href="privacy.html">Privacy</a><a href="eula.html">License agreement</a></nav>
+    <nav aria-label="Links"><a href="pricing.html">Pricing</a><a href="help.html">Help</a><a href="changelog.html">What's new</a>{support}<a href="terms.html">Terms and refunds</a><a href="privacy.html">Privacy</a><a href="eula.html">License agreement</a><a href="press.html">Press</a></nav>
   </div>
 </footer>
 </body>
@@ -219,5 +219,21 @@ compare('mac-serial-console.html', 'Terminal and screen', 'A serial console app 
          ('XMODEM to recover a switch', 'Built in', 'Needs extra tools')],
         '<h2>Which cables work?</h2><p>USB console cables with FTDI, Prolific, Silicon Labs or CH340 chips, and the USB-C or mini-USB console ports on newer switches. Apple silicon and Intel Macs, macOS 12 or later.</p>',
         'Connect to a switch or router console from a Mac without screen or Terminal: Rackside finds the USB console cable and detects the speed.')
+
+# ------------------------------------------------------------------ press kit
+shots = [('dark-connect', 'Connect: console cables appear by themselves'), ('dark-devices', 'Devices'),
+         ('dark-backups', 'Config backups'), ('dark-netmap', 'Network map'), ('dark-portmap', 'Port mapper'),
+         ('dark-tools', 'Tools'), ('light-session', 'A terminal session'), ('light-connect', 'Connect (light)')]
+cards = ''.join(
+    f'<a class="card" href="img/{f}.webp" download style="text-decoration:none"><img src="img/{f}.webp" alt="{html.escape(t)}" style="width:100%;border-radius:6px;border:1px solid var(--border)"><p>{html.escape(t)}</p></a>'
+    for f, t in shots)
+pressbody = head('Press', 'Rackside press kit', 'Everything you need to write about or review Rackside. Want a free Pro license for a review? Get in touch.')
+pressbody += band("""<div class="prose">
+<h2>In one line</h2><p>Rackside is a console app for network engineers that finds your console cable and keeps config backups, a network map and push config in the same window.</p>
+<h2>In one paragraph</h2><p>Rackside is a desktop app for Windows, macOS and Linux that connects to switches, routers and firewalls over USB console cables, USB-C console ports, SSH and Telnet. It detects console cables automatically, and its Pro tier adds scheduled config backups with Git history, config checks, push config across many devices, a network map from CDP and LLDP, a syslog server and live device status. It is made by Brayden Dolph, an independent developer.</p>
+<h2>Logo</h2><p><a href="img/icon.svg" download>App icon (SVG)</a> · <a href="img/icon-180.png" download>App icon (PNG)</a> · <a href="img/share.png" download>Social preview image</a></p>
+</div>""")
+pressbody += band(f'<div class="grid-head"><span class="caption">Screenshots</span><h2>Click to download</h2></div><div class="cards">{cards}</div>', alt=True)
+page('press.html', 'Press kit · Rackside', 'Logos, screenshots and a description of Rackside for reviewers and press.', pressbody)
 
 print('built', sorted(f for f in os.listdir(OUT) if f.endswith('.html')))
