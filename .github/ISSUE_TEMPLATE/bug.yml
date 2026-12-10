@@ -1,0 +1,31 @@
+name: Report a bug
+description: Something in Rackside doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for taking the time. Issues here are **public**: leave out passwords, configs and IP addresses you'd rather keep private."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: "1. Open Connect › Serial / USB\n2. Click the cable\n3. …"
+  - type: input
+    id: device
+    attributes:
+      label: Device or cable involved (if any)
+      placeholder: "Cisco C9300 on IOS-XE 17.9, FTDI USB console cable"
+  - type: input
+    id: version
+    attributes:
+      label: Rackside version and system
+      description: Filled in for you when you use Settings › About › Report a bug.
+    validations:
+      required: true

@@ -1,0 +1,101 @@
+{
+  "5.2.0": [
+    "Rackside Pro: config backups, config checks, run commands, push config, the network map, the syslog server and live status are now part of Rackside Pro, with a 14-day free trial. Consoles, SSH, Telnet, SFTP, TFTP and the network tools stay free.",
+    "Settings › Rackside Pro: enter your license key, move it to another computer, or buy Pro. Pro keeps working offline for up to 30 days.",
+    "Settings › About: the license agreement, privacy policy and open-source licenses, plus Report a bug and Suggest a feature buttons.",
+    "Safer updates: update information can now be digitally signed and is checked before anything is downloaded.",
+    "Safer SFTP downloads: file names from a server can no longer place files outside the folder you chose."
+  ],
+  "5.1.1": [
+    "New: Settings › Terminal › Work like PuTTY. Highlight text to copy it, right-click to paste (even with text still highlighted), and middle-click pastes too. Shift+right-click still opens the menu.",
+    "With Work like PuTTY on, pastes into SSH and Telnet sessions go out all at once, the way PuTTY does. Serial consoles keep a short pause between lines so slow devices don't drop characters. Rackside only asks before pastes over 200 lines.",
+    "If you had right-click set to paste, Work like PuTTY is already on for you.",
+    "A new custom color picker: drag the square and the hue bar smoothly, type or paste a hex code, or pick a color from the screen. Changes preview live; Apply keeps them and Cancel puts the old color back."
+  ],
+  "5.1.0": [
+    "Rackside now runs on Linux: a .deb for Ubuntu, Debian and Mint, and an AppImage for other distributions. Both update themselves.",
+    "On Linux, Rackside explains the one-time steps it needs: joining the dialout group for console cables, and allowing ports 69 and 514 for the TFTP and syslog servers.",
+    "Behind the scenes, the code is reorganized into smaller, clearly named modules. Nothing changes in how the app works."
+  ],
+  "5.0.0": [
+    "Console Connect is now Rackside, with a new icon. Your settings, devices, saved passwords, logs and backups all carry over, and updates keep working.",
+    "Windows: Setup moves the app to its new name and replaces the Start menu and desktop shortcuts. If you pinned the app to the taskbar, pin Rackside again.",
+    "Mac: the app renames itself to Rackside in your Applications folder the first time it opens after updating. If you kept it in the Dock, add Rackside to the Dock again.",
+    "The icon's status light follows your accent colour."
+  ],
+  "4.3.1": [
+    "Notepad is now under Tools too, so you can use it without a session open. It's the same scratchpad as the terminal's notepad panel, and both stay in sync.",
+    "Ctrl+Shift+J (⌘J on Mac) opens the notepad panel in a terminal, or Tools › Notepad anywhere else. You'll also find it in Search and the Help menu."
+  ],
+  "4.3.0": [
+    "Notepad beside your sessions: click the notepad icon or press Ctrl+Shift+J (⌘J on Mac). A Scratchpad for anything, plus “This device” for the notes of the saved device you’re connected to (the same notes as under Devices). Everything saves as you type.",
+    "Right-click selected terminal text › Add to notepad, Insert time for change logs, and Send selection to type lines from the notepad into the session.",
+    "Run commands can save command sets: pick one from the list to fill in the commands, and optionally the devices too. Starts with Health check, Interface errors, CDP and LLDP neighbors, and MAC and ARP tables.",
+    "Settings › Devices › Move to another computer now brings the notepad along."
+  ],
+  "4.2.3": [
+    "Pick any color: the accent, terminal text and highlight rule colors each have five standard colors plus Custom, which opens your system's color picker. Your last few custom colors are kept.",
+    "Custom colors stay readable: button text switches between black and white, dark mode uses a lighter shade when needed, and you're told if a color will be hard to see.",
+    "If Windows Security blocks an update, Console Connect tries again, then explains what happened with buttons to open Protection history or run the installer from your Downloads folder.",
+    "The app only closes for an update once the installer has actually started."
+  ],
+  "4.2.2": [
+    "Console connections press Enter again if the device doesn’t answer straight away, and say so if nothing comes back (usually the wrong baud rate).",
+    "Fixed: Ctrl+Shift+V and Shift+Insert pasted twice on Windows.",
+    "Back up all now backs up four devices at a time, so large networks finish about four times faster.",
+    "Live status checks more devices at once, so big device lists update about four times faster."
+  ],
+  "4.2.1": [
+    "Console Connect now lists Brayden Dolph as its developer in Windows Apps, the installer and the Mac About window."
+  ],
+  "4.2.0": [
+    "Network map (Devices › Network map): reads CDP and LLDP neighbors from your saved switches and draws what plugs into what. Click a link to see both port names, click a device to open it, and add neighbors you haven't saved yet.",
+    "Firmware check: set the software version each device type should run; Devices and Inventory show which devices are behind.",
+    "Quick commands: one-click buttons in the terminal for each device type, which you can edit.",
+    "Serial sign-in: pick a sign-in profile on the Connect page and Console Connect types the username, password and enable password when the console asks.",
+    "Every session is saved to a log per device, and Tools › Session history searches across all of them.",
+    "Move to a new computer: Settings › Devices › Export saves devices, sign-in profiles and settings to one file locked with a password you choose; Import brings them in on the other computer.",
+    "A keyboard shortcut sheet (Ctrl+Shift+/ or ⌘/, or Help › Keyboard Shortcuts) and a short tour of the app the first time you open it.",
+    "Fixed a hidden error when a session opened inside the main window."
+  ],
+  "4.1.0": [
+    "Live device status: saved devices are checked in the background, with a green, amber or red dot on Devices and Connect, a notification when one goes down or comes back, and an Unreachable filter.",
+    "Back up after a change: when a device reports a config change to the syslog server, it is backed up a moment later, and the backup shows who made the change and from where.",
+    "Push config (Devices › Push config): send the same change to many devices, with {{fields}} for values that differ per device. Preview every command first; devices are changed one at a time, backed up before and after, and it stops at the first rejected line.",
+    "Saved changes you can reuse, and new options under Settings › Devices for live status and change backups."
+  ],
+  "4.0.0": [
+    "One window for everything: a sidebar with Connect, Sessions, Devices, Tools, Servers and Settings. Tools and Settings no longer open their own windows.",
+    "Connect keeps Serial / USB and Network on separate tabs, and terminal tabs now open inside the window under Sessions. Pop out still opens them in their own window.",
+    "Devices: every saved device in one list with folders, tags and notes, and an overview of its last backup, config checks, ports and hardware. Notes are shown when you connect.",
+    "Tools has a home page. Test a host puts Diagnose, Ping, Traceroute, DNS lookup and Port check on tabs that share the address you typed.",
+    "Search anything with Ctrl+K (⌘K on Mac): devices, serial ports, pages, settings and actions like Back up all now.",
+    "A new Tools icon, clearer names throughout, and a badge on Devices when a backup failed or a config check is failing."
+  ],
+  "3.7.0": [
+    "Port mapper (Network tools › Devices): see every switch port as up, down, unused, disabled or err-disabled, with its VLAN, description, speed and how long it has been idle.",
+    "A switch faceplate view, filters by status and VLAN, a Free ports list (unused for 7, 30 or 90 days, or never used) you can copy, and CSV export."
+  ],
+  "3.6.0": [
+    "A cleaner Network tools window: pages grouped into Troubleshoot, Devices, Servers and Tools, with a green dot when the TFTP or syslog server is running.",
+    "Consistent page headers and buttons, clearer config checks, a tidier syslog page and an inventory table that fits.",
+    "A welcome screen for first-time users, search for long device lists, and helpful empty pages that point to the next step."
+  ],
+  "3.5.0": [
+    "Runs in the notification area (menu bar on Mac) when you close its windows, and can start when you sign in, so scheduled backups and the syslog server keep working.",
+    "Sign-in profiles: save a username, password and enable password once and use them for many devices.",
+    "Syslog server: receive device logs live, filter by device, severity or text, and save them to daily files.",
+    "Run commands on many devices at once, and collect an inventory of models, serial numbers and software versions (exports to CSV).",
+    "Config checks: rules each device's config must follow, checked after every backup.",
+    "Import devices from a CSV file, PuTTY or SecureCRT, keep backups in a shared folder, and keep Git history of every change."
+  ],
+  "3.4.0": [
+    "Scheduled config backups: daily or weekly at a time you choose, with catch-up if the computer was off or asleep, and a notification with the results.",
+    "Restore any saved config: serve it from the built-in TFTP server with the copy commands ready to paste, or send it line by line through a terminal tab.",
+    "Config backups now work with Telnet devices as well as SSH."
+  ],
+  "3.3.0": [
+    "Automatic updates: Console Connect checks for new versions, downloads them in the background and installs when you restart or quit.",
+    "Check for Updates… in the menu, and an Updates section in Settings."
+  ]
+}
